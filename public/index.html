@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Bonjour 👋</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>👋 Bonjour</h1>
+    <p>Entre ton prénom :</p>
+
+    <input type="text" id="nameInput" placeholder="Ton prénom">
+    <button onclick="sayHello()">Dire bonjour</button>
+
+    <h2 id="result"></h2>
+  </div>
+
+  <script>
+    function sayHello() {
+      const name = document.getElementById("nameInput").value;
+      const result = document.getElementById("result");
+
+      if (name.trim() === "") {
+        result.textContent = "Entre un prénom 😊";
+      } else {
+        result.textContent = `Bonjour ${name} 👋`;
+      }
+    }
+  </script>
+</body>
+</html>
